@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | FIFASH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">FIFASH</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html#products">Shop</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="checkout.html">Checkout <span class="cart-badge" id="cartBadge">0</span></a>
+            <a href="login.html" class="login-link" id="authLink">Login</a>
+        </nav>
+    </header>
+
+    <main class="page-wrap">
+        <section class="login-card">
+            <h2>Welcome Back</h2>
+            <p>Login to continue shopping your favorite looks.</p>
+
+            <form onsubmit="event.preventDefault(); login();">
+                <input type="text" id="username" placeholder="Enter username">
+                <input type="password" id="password" placeholder="Enter password">
+                <button type="submit">Login</button>
+                <p id="loginMessage"></p>
+            </form>
+
+            <a href="index.html" class="back-link">Back to Home</a>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

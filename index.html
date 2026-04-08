@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFASH | Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">FIFASH</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#products">Shop</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="checkout.html">Checkout <span class="cart-badge" id="cartBadge">0</span></a>
+            <a href="login.html" class="login-link" id="authLink">Login</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <p class="badge">Spring Edit 2026</p>
+            <h1>Elevate Every Day With Signature Fashion</h1>
+            <p class="subtext">
+                Discover curated styles from chudi to saree, designed for comfort,
+                movement, and effortless elegance from morning plans to evening events.
+            </p>
+
+            <div class="hero-tags">
+                <span>Premium Fabrics</span>
+                <span>Fast Delivery</span>
+                <span>Easy Returns</span>
+            </div>
+
+            <div class="hero-cta-row">
+                <button class="shop-btn" id="shopNowBtn">Shop Collection</button>
+                <a href="checkout.html" class="secondary-btn">Checkout Now</a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <strong>3k+</strong>
+                    <p>Happy Shoppers</p>
+                </div>
+                <div>
+                    <strong>180+</strong>
+                    <p>Weekly Orders</p>
+                </div>
+                <div>
+                    <strong>4.8</strong>
+                    <p>Average Rating</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/dress1.webp" alt="Featured red dress">
+        </div>
+    </section>
+
+    <section class="products" id="products">
+        <div class="products-header">
+            <h2>Our Dresses</h2>
+            <p id="productCount">Showing 0 items</p>
+        </div>
+
+        <div class="filter-box">
+            <input type="text" id="search" placeholder="Search dresses">
+            <select id="priceFilter">
+                <option value="all">All Prices</option>
+                <option value="low">Below ₹1000</option>
+                <option value="high">₹1000 and above</option>
+            </select>
+        </div>
+
+        <div class="product-container" id="productContainer">
+            <article class="card" data-name="Cotton Chudi Set" data-price="999" data-image="images/dress1.webp">
+                <img src="images/dress1.webp" alt="Cotton Chudi Set">
+                <h3>Cotton Chudi Set</h3>
+                <p>₹999</p>
+                <div class="actions">
+                    <button class="primary" onclick="addToCart('Cotton Chudi Set', 999)">Add to Cart</button>
+                    <button class="wishlist" onclick="addWishlist('Cotton Chudi Set', 999)">Wishlist</button>
+                </div>
+            </article>
+
+            <article class="card" data-name="Silk Saree" data-price="1699" data-image="images/dress2.webp">
+                <img src="images/dress2.webp" alt="Silk Saree">
+                <h3>Silk Saree</h3>
+                <p>₹1699</p>
+                <div class="actions">
+                    <button class="primary" onclick="addToCart('Silk Saree', 1699)">Add to Cart</button>
+                    <button class="wishlist" onclick="addWishlist('Silk Saree', 1699)">Wishlist</button>
+                </div>
+            </article>
+
+            <article class="card" data-name="Printed Long Top" data-price="1199" data-image="images/dress3.webp">
+                <img src="images/dress3.webp" alt="Printed Long Top">
+                <h3>Printed Long Top</h3>
+                <p>₹1199</p>
+                <div class="actions">
+                    <button class="primary" onclick="addToCart('Printed Long Top', 1199)">Add to Cart</button>
+                    <button class="wishlist" onclick="addWishlist('Printed Long Top', 1199)">Wishlist</button>
+                </div>
+            </article>
+
+            <article class="card" data-name="Casual T-Shirt" data-price="799" data-image="images/dress1.webp">
+                <img src="images/dress1.webp" alt="Casual T-Shirt">
+                <h3>Casual T-Shirt</h3>
+                <p>₹799</p>
+                <div class="actions">
+                    <button class="primary" onclick="addToCart('Casual T-Shirt', 799)">Add to Cart</button>
+                    <button class="wishlist" onclick="addWishlist('Casual T-Shirt', 799)">Wishlist</button>
+                </div>
+            </article>
+
+            <article class="card" data-name="Short Top" data-price="899" data-image="images/dress2.webp">
+                <img src="images/dress2.webp" alt="Short Top">
+                <h3>Short Top</h3>
+                <p>₹899</p>
+                <div class="actions">
+                    <button class="primary" onclick="addToCart('Short Top', 899)">Add to Cart</button>
+                    <button class="wishlist" onclick="addWishlist('Short Top', 899)">Wishlist</button>
+                </div>
+            </article>
+
+            <article class="card" data-name="Classic Party Frock" data-price="1499" data-image="images/LIG40_1_-min.webp">
+                <img src="images/LIG40_1_-min.webp" alt="Classic Party Frock">
+                <h3>Classic Party Frock</h3>
+                <p>₹1499</p>
+                <div class="actions">
+                    <button class="primary" onclick="addToCart('Classic Party Frock', 1499)">Add to Cart</button>
+                    <button class="wishlist" onclick="addWishlist('Classic Party Frock', 1499)">Wishlist</button>
+                </div>
+            </article>
+
+            <article class="card" data-name="Royal Maxi Dress" data-price="1399" data-image="images/dress1.webp">
+                <img src="images/dress1.webp" alt="Royal Maxi Dress">
+                <h3>Royal Maxi Dress</h3>
+                <p>₹1399</p>
+                <div class="actions">
+                    <button class="primary" onclick="addToCart('Royal Maxi Dress', 1399)">Add to Cart</button>
+                    <button class="wishlist" onclick="addWishlist('Royal Maxi Dress', 1399)">Wishlist</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
